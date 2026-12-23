@@ -1,0 +1,29 @@
+{
+  "name": "geoverio",
+  "version": "0.1.0",
+  "description": "Server-side GeoVerio client for Node.js and TypeScript",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GeoVerio/geoverio-node.git"
+  },
+  "homepage": "https://www.geoverio.com/developers/",
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  }
+}
