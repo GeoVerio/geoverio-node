@@ -1,6 +1,7 @@
 {
   "name": "geoverio",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "license": "MIT",
   "description": "Server-side GeoVerio client for Node.js and TypeScript",
   "type": "module",
   "engines": {
