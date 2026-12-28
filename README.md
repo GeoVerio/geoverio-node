@@ -2,8 +2,10 @@
 
 Server-side JavaScript and TypeScript client for Node.js 20 and later. Type declarations are included.
 
+Install version 0.1.1 from [npm](https://www.npmjs.com/package/geoverio/v/0.1.1).
+
 ```sh
-npm install https://github.com/GeoVerio/geoverio-node/archive/refs/tags/v0.1.1.tar.gz
+npm install geoverio@0.1.1
 ```
 
 Set GEOVERIO_API_KEY in the server environment. Run only the examples you need.
